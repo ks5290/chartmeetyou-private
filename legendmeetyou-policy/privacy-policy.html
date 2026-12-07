@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>레전드미츄(LegendMeetYou) 개인정보처리방침</title>
+<meta name="description" content="레전드미츄(LegendMeetYou, com.meetyou.legend)의 개인정보처리방침 — 회원가입 없음, 광고 없음, 개발자 서버 없음. 설정은 기기 안에만 저장하고 공개 시세만 조회합니다. 모의투자이며 투자자문이 아닙니다.">
+<style>
+  :root{
+    --bg:#f3f5fb; --card:#ffffff; --ink:#0f1b33; --muted:#5a6a85; --line:#dde3f0;
+    --brand:#1d4ed8; --brand2:#2563eb; --gold:#a97b12; --mint:#0f8a5f; --mintbg:#e8faf2;
+    --warnbg:#fff8e8; --warnline:#f0d29a;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0a1020; --card:#121a2c; --ink:#e8eefb; --muted:#9fb0ca; --line:#25324a;
+           --brand:#8db2ff; --brand2:#a6c4ff; --gold:#e6b93f; --mint:#49d39c; --mintbg:#0e2a20;
+           --warnbg:#2a2210; --warnline:#5c4a1e; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:17px; line-height:1.75; word-break:keep-all;
+  }
+  .wrap{max-width:820px; margin:0 auto; padding:28px 20px 72px}
+  header.top{
+    background:linear-gradient(135deg,#0b1b3a 0%,#16307a 55%,#2757c9 100%);
+    color:#fff; border-radius:20px; padding:26px 24px; box-shadow:0 10px 30px rgba(11,27,58,.24);
+  }
+  header.top .kicker{font-size:14px; letter-spacing:.04em; color:#cfdcfb; margin:0 0 6px}
+  header.top h1{margin:0; font-size:26px; line-height:1.35; letter-spacing:-.01em}
+  header.top .sub{margin:10px 0 0; font-size:15px; color:#e2eafe}
+  header.top .meta{margin:14px 0 0; display:flex; flex-wrap:wrap; gap:8px}
+  header.top .meta span{background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.28);
+    border-radius:999px; padding:4px 12px; font-size:13.5px}
+  .summary{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:18px 0 6px}
+  .summary div{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 10px; text-align:center}
+  .summary b{display:block; font-size:17px; color:var(--brand)}
+  .summary small{color:var(--muted); font-size:13px}
+  section{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 22px 6px; margin:16px 0}
+  h2{font-size:19px; margin:0 0 12px; letter-spacing:-.01em}
+  h2 .n{display:inline-block; min-width:26px; height:26px; line-height:26px; text-align:center;
+    background:var(--brand); color:#fff; border-radius:8px; font-size:14px; margin-right:9px; vertical-align:1px}
+  p{margin:0 0 14px}
+  ul{margin:0 0 14px; padding-left:20px}
+  li{margin:5px 0}
+  .muted{color:var(--muted)}
+  .ok{background:var(--mintbg); border:1px solid rgba(15,138,95,.28); border-radius:12px; padding:12px 14px; margin:0 0 16px}
+  .ok b{color:var(--mint)}
+  .note{background:var(--warnbg); border:1px solid var(--warnline); border-radius:12px; padding:12px 14px; margin:0 0 16px; font-size:15.5px}
+  .note b{color:var(--gold)}
+  table{width:100%; border-collapse:collapse; margin:0 0 16px; font-size:15.5px}
+  th,td{border:1px solid var(--line); padding:10px 12px; text-align:left; vertical-align:top}
+  th{background:rgba(29,78,216,.07); font-weight:600; white-space:nowrap}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:14.5px;
+    background:rgba(29,78,216,.08); padding:1px 6px; border-radius:6px}
+  a{color:var(--brand2); text-underline-offset:3px}
+  footer{margin-top:26px; text-align:center; color:var(--muted); font-size:14px; line-height:1.9}
+  footer .brand{color:var(--brand); font-weight:700}
+  @media (max-width:640px){
+    body{font-size:16px}
+    .wrap{padding:18px 14px 56px}
+    header.top{padding:22px 18px; border-radius:16px}
+    header.top h1{font-size:22px}
+    .summary{grid-template-columns:repeat(2,1fr)}
+    section{padding:18px 16px 4px}
+    th{white-space:normal}
+    table,thead,tbody,tr,th,td{display:block; width:100%}
+    thead{display:none}
+    tr{border:1px solid var(--line); border-radius:12px; margin-bottom:10px; overflow:hidden}
+    td{border:0; border-bottom:1px solid var(--line)}
+    td:last-child{border-bottom:0}
+    td::before{content:attr(data-l); display:block; font-size:13px; color:var(--muted); margin-bottom:2px}
+  }
+  @media print{
+    body{background:#fff; color:#000; font-size:12pt}
+    header.top{box-shadow:none; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+    section{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <p class="kicker">개인정보처리방침 · PRIVACY POLICY</p>
+    <h1>레전드미츄(LegendMeetYou)</h1>
+    <p class="sub">대가 8명의 매매 규칙으로 같은 돈을 겨루는 모의투자 리그</p>
+    <p class="meta">
+      <span>패키지 com.meetyou.legend</span>
+      <span>시행일 2026-12-08</span>
+      <span>버전 1.0</span>
+    </p>
+  </header>
+
+  <div class="summary">
+    <div><b>없음</b><small>수집하는 개인정보</small></div>
+    <div><b>없음</b><small>광고·분석 SDK</small></div>
+    <div><b>없음</b><small>회원가입·로그인</small></div>
+    <div><b>기기 안</b><small>모든 설정 저장</small></div>
+  </div>
+
+  <section>
+    <h2><span class="n">1</span>적용 범위와 운영자</h2>
+    <p>이 개인정보처리방침은 개인 개발자 <strong>김성운</strong>이 배포하는 안드로이드 앱 <strong>레전드미츄(LegendMeetYou)</strong>(패키지 <code>com.meetyou.legend</code>, 이하 “앱”)에 적용됩니다.</p>
+    <p>앱은 가치 투자·모멘텀 등 <strong>8가지 투자 철학을 규칙으로 옮긴 모의투자 대회</strong>를 직접 열고, 8명의 자동 참가자와 같은 기간·같은 돈으로 겨룬 결과를 실제 과거 종가로 비교해 보는 학습·실험 도구입니다.</p>
+    <div class="ok"><b>한 줄 요약</b> — 앱은 이용자의 개인정보를 <strong>수집하지 않습니다</strong>. 내 바스켓 종목·대회 설정·알림 설정은 <strong>이용자의 기기 안에만</strong> 저장되고, 시세를 볼 때도 <strong>공개 시세(Yahoo Finance)</strong>에 종목 이름만 요청합니다. 개발자는 그 내용을 받지도, 보관하지도 않습니다.</div>
+  </section>
+
+  <section>
+    <h2><span class="n">2</span>수집하는 개인정보</h2>
+    <p><strong>앱은 개인정보를 수집하지 않습니다.</strong> 다음 항목을 모두 확인했으며, 해당 기능 자체가 없습니다.</p>
+    <ul>
+      <li>회원가입·로그인·소셜 계정 연동 — <strong>없음</strong></li>
+      <li>이름·전화번호·이메일·주소·생년월일 등 신상정보 입력란 — <strong>없음</strong></li>
+      <li>광고 SDK·분석(애널리틱스)·크래시 수집 SDK — <strong>없음</strong> (외부 라이브러리를 하나도 쓰지 않습니다)</li>
+      <li>개발자 서버로 보내는 전송 — <strong>없음</strong> (앱에는 개발자가 운영하는 서버가 없습니다)</li>
+      <li>위치·연락처·사진첩·통화기록·문자 접근 — <strong>없음</strong> (해당 권한을 요청하지 않습니다)</li>
+      <li>기기 식별자(광고 ID·IMEI 등) 수집 — <strong>없음</strong></li>
+      <li>증권 계좌·카드·결제 정보 연동 — <strong>없음</strong> (실제 주문 기능이 없습니다)</li>
+    </ul>
+    <p class="muted">앱을 내려받은 경로(Google Play)에서 구글이 처리하는 정보는 Google의 개인정보처리방침을 따릅니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">3</span>기기 안에 저장되는 정보</h2>
+    <p>앱은 화면 설정을 안드로이드의 앱 전용 저장소(<code>SharedPreferences</code> 이름 <code>legend</code>)에만 저장합니다. 이 값들은 <strong>기기를 떠나지 않으며</strong>, 개발자나 다른 이용자가 볼 수 없습니다.</p>
+    <table>
+      <thead><tr><th>저장 항목</th><th>쓰임</th></tr></thead>
+      <tbody>
+        <tr><td data-l="저장 항목">내 바스켓 종목 목록</td><td data-l="쓰임">홈의 `오늘의 주가` 6칸과 대회 개설의 종목 범위를 채우기 위해</td></tr>
+        <tr><td data-l="저장 항목">내가 개설한 대회 설정</td><td data-l="쓰임">종목 범위·기간·체결 기준·초기 금액·수수료를 다시 열 때 그대로 쓰기 위해</td></tr>
+        <tr><td data-l="저장 항목">진행 중인 대회의 진행 상태</td><td data-l="쓰임">실제 종가가 들어올 때마다 2일차·3일차로 이어 가기 위해</td></tr>
+        <tr><td data-l="저장 항목">매매 알림 설정과 확인 기록</td><td data-l="쓰임">따라보는 참가자가 새로 사거나 팔 때 알림을 보내고, 같은 매매를 두 번 알리지 않기 위해</td></tr>
+        <tr><td data-l="저장 항목">화면 언어(한국어·영어)</td><td data-l="쓰임">앱을 다시 열어도 고른 언어로 보여 주기 위해</td></tr>
+      </tbody>
+    </table>
+    <p class="muted">위 값은 앱 안 `설정`에서 바꾸거나, 앱을 삭제하면 기기에서 함께 지워집니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">4</span>앱이 외부에 요청하는 것</h2>
+    <p>앱은 시세와 과거 일봉을 보여 주기 위해 <strong>Yahoo Finance의 공개 시세 주소</strong>(<code>query1.finance.yahoo.com</code>)에만 요청합니다.</p>
+    <ul>
+      <li><strong>보내는 것</strong> — 종목 심볼(예: <code>AAPL</code>, <code>005930.KS</code>)과 기간. 이용자의 이름·기기 정보·위치·설정은 보내지 않습니다.</li>
+      <li><strong>받는 것</strong> — 종가·시가·고가·저가·거래량 같은 공개 시세 값.</li>
+      <li><strong>남는 것</strong> — 일반적인 인터넷 요청과 마찬가지로 접속 IP가 상대 서버에 전달됩니다. 이는 앱이 별도로 저장하거나 개발자가 받아 보는 정보가 아니며, Yahoo의 정책을 따릅니다.</li>
+    </ul>
+    <p class="muted">시세는 지연되거나 비어 있을 수 있습니다. 앱은 시세 출처와 기준일을 화면에 적고, 값이 없을 때는 그 사실을 함께 보여 줍니다. 앱은 Yahoo 및 어떤 증권사·운용사와도 제휴·후원·승인 관계가 없습니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">5</span>알림</h2>
+    <p>앱의 알림은 <strong>기기 안에서 앱이 직접 만드는 알림</strong>입니다. 서버 푸시(원격 알림)를 쓰지 않으므로 알림 내용이 외부로 나가지 않습니다.</p>
+    <ul>
+      <li>따라보는 참가자가 새로 사거나 팔면 알려 주는 `매매 알림` — 알림 문구에는 참가자 이름·종목·가격이 들어갑니다.</li>
+      <li>기기를 다시 켜도 예약된 알림 점검이 이어지도록 부팅 완료 신호를 받습니다(아래 권한 참고).</li>
+      <li>알림은 <strong>설정에서 언제든 끌 수 있고</strong>, 안드로이드 설정에서 앱 알림을 차단해도 됩니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">6</span>앱이 요청하는 권한</h2>
+    <table>
+      <thead><tr><th>권한</th><th>왜 필요한가</th></tr></thead>
+      <tbody>
+        <tr><td data-l="권한"><code>INTERNET</code></td><td data-l="왜">공개 시세를 조회하기 위해</td></tr>
+        <tr><td data-l="권한"><code>POST_NOTIFICATIONS</code></td><td data-l="왜">매매 알림을 보내기 위해(안드로이드 13 이상에서 이용자가 허용한 경우에만)</td></tr>
+        <tr><td data-l="권한"><code>RECEIVE_BOOT_COMPLETED</code></td><td data-l="왜">기기를 다시 켠 뒤에도 알림 점검을 이어 가기 위해</td></tr>
+      </tbody>
+    </table>
+    <p>위 세 가지 외의 권한은 요청하지 않습니다. 카메라·마이크·위치·연락처·저장소 전체 접근 권한이 없습니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">7</span>모의투자이며 투자자문이 아닙니다</h2>
+    <div class="note"><b>중요</b> — 앱의 모든 대회·수익률·금액은 <strong>실제 돈이 오가지 않는 모의 기록</strong>입니다. 앱은 실제 주문을 넣지 않고 증권 계좌와 연결되지 않습니다.</div>
+    <ul>
+      <li>앱이 보여 주는 참가자는 사람이 아니라 <strong>공개된 투자 철학을 앱이 규칙으로 옮겨 자동으로 실행한 기록</strong>입니다.</li>
+      <li>참고 철학(예: 워런 버핏·벤저민 그레이엄 등)은 <strong>교육용 문헌을 소개하는 것</strong>이며, 해당 인물·운용사와 제휴·승인 관계가 없습니다.</li>
+      <li>과거 종가로 계산한 결과는 미래의 수익을 뜻하지 않습니다.</li>
+      <li>앱은 <strong>투자자문·투자일임·종목 추천을 제공하지 않습니다.</strong> 투자 판단과 그 결과는 이용자 본인의 책임입니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">8</span>제3자 제공·판매·공유</h2>
+    <p><strong>없습니다.</strong> 앱은 수집하는 개인정보가 없으므로 제3자에게 제공하거나 판매할 정보도 없습니다. 광고·분석 사업자에게 전달하는 데이터도 없습니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">9</span>보관 기간과 삭제 방법</h2>
+    <ul>
+      <li>저장되는 값은 모두 <strong>이용자 기기 안에만</strong> 있고, 개발자는 보관하지 않습니다.</li>
+      <li>앱 안 `설정`에서 바스켓·알림 설정을 바꾸거나 초기화할 수 있습니다.</li>
+      <li><strong>앱을 삭제하면</strong> 기기에 저장된 값도 함께 지워집니다(안드로이드 앱 전용 저장소).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">10</span>아동의 개인정보</h2>
+    <p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다. 앱은 투자 학습을 위한 모의투자 도구이므로 <strong>성인 이용자</strong>를 기준으로 만들어졌습니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">11</span>방침의 변경</h2>
+    <p>앱의 기능이 바뀌어 이 방침의 내용이 달라지면, 바뀐 방침을 이 페이지에 올리고 <strong>시행일과 버전</strong>을 함께 표시합니다. 개인정보 처리에 중요한 변경이 있으면 앱 업데이트 안내에 함께 적습니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">12</span>문의</h2>
+    <p>이 방침이나 앱의 개인정보 처리에 대해 궁금한 점이 있으면 아래로 알려 주세요.</p>
+    <p>개발자 <strong>김성운</strong> · 이메일 <a href="mailto:ks5290@gmail.com">ks5290@gmail.com</a></p>
+    <p class="muted">앱: 레전드미츄(LegendMeetYou) · 패키지 com.meetyou.legend · 시행일 2026-12-08 · 버전 1.0</p>
+  </section>
+
+  <footer>
+    <p><span class="brand">레전드미츄(LegendMeetYou)</span> — 대가 8명의 매매 규칙으로 같은 돈을 겨루는 모의투자 리그</p>
+    <p>모의투자 · 투자자문 아님 · 실제 돈이 오가지 않습니다</p>
+  </footer>
+
+</div>
+</body>
+</html>
