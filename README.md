@@ -33,3 +33,13 @@ GitHub Pages를 `main` 브랜치 / 루트(`/`)로 켜면 아래에서 열립니�
 - 앱을 지우면 기기에 저장된 값도 함께 지워집니다.
 
 ※ 앱 소스 코드는 이 저장소에 없습니다(비공개 저장소에서 관리).
+
+## 함께 공개하는 다른 앱 방침
+
+| 앱 | 패키지 | 주소 |
+|---|---|---|
+| 공항미츄(AirportMeetYou) | `com.meetyou.airport` | https://ks5290.github.io/chartmeetyou-private/airportmeetyou-policy/ |
+| 레전드미츄(LegendMeetYou) | `com.meetyou.legend` | https://ks5290.github.io/chartmeetyou-private/legendmeetyou-policy/ |
+| 추억미츄(MemoryMeetYou) | `com.meetyou.memory` | https://ks5290.github.io/chartmeetyou-private/memorymeetyou-policy/ |
+
+각 폴더의 `index.html` 과 `privacy-policy.html` 은 같은 내용입니다(방침을 고칠 때 두 파일을 함께 고칩니다).
