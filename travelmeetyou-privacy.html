@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>여행미츄(TravelMeetYou) 개인정보처리방침 · Privacy Policy</title>
+<meta name="description" content="여행미츄(TravelMeetYou, com.meetyou.travel)의 개인정보처리방침 — 회원가입 없음, 광고 없음, 개발자 서버 없음. 저장한 장소·사진·코스는 기기 안에만 두고, 지도·검색은 카카오·네이버·TMAP 공개 API를 그때그때 조회합니다.">
+<style>
+  :root{
+    --bg:#f4f8fe; --card:#ffffff; --ink:#0e1a2b; --muted:#57687c; --line:#dbe6f5;
+    --brand:#2457e6; --brand2:#2f7ce0; --mint:#0f8a5f; --mintbg:#e7faf2; --warnbg:#fff7e8; --warnline:#f0cf8f;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#07111d; --card:#101d2c; --ink:#e7effa; --muted:#9db0c6; --line:#22344a;
+           --brand:#7aa7ff; --brand2:#95bdff; --mint:#49d39c; --mintbg:#0e2a20; --warnbg:#2a2210; --warnline:#5c4a1e; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:17px; line-height:1.75; word-break:keep-all;
+  }
+  .wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+  header.top{
+    background:linear-gradient(135deg,#0b1f45 0%,#2457e6 62%,#3f9bf0 100%);
+    color:#fff; border-radius:20px; padding:26px 24px; box-shadow:0 10px 30px rgba(10,37,64,.22);
+  }
+  header.top .kicker{font-size:14px; letter-spacing:.04em; color:#cfe3fb; margin:0 0 6px}
+  header.top h1{margin:0; font-size:26px; line-height:1.35; letter-spacing:-.01em}
+  header.top .sub{margin:10px 0 0; font-size:15px; color:#e4efff}
+  header.top .meta{margin:14px 0 0; display:flex; flex-wrap:wrap; gap:8px}
+  header.top .meta span{background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.28);
+    border-radius:999px; padding:4px 12px; font-size:13.5px}
+  .summary{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:18px 0 6px}
+  .summary div{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 10px; text-align:center}
+  .summary b{display:block; font-size:17px; color:var(--brand)}
+  .summary small{color:var(--muted); font-size:13px}
+  section{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 22px 6px; margin:16px 0}
+  h2{font-size:19px; margin:0 0 12px; letter-spacing:-.01em}
+  h2 .n{display:inline-block; min-width:26px; height:26px; line-height:26px; text-align:center;
+    background:var(--brand); color:#fff; border-radius:8px; font-size:14px; margin-right:9px; vertical-align:1px}
+  p{margin:0 0 14px}
+  ul{margin:0 0 14px; padding-left:20px}
+  li{margin:5px 0}
+  .muted{color:var(--muted)}
+  .ok{background:var(--mintbg); border:1px solid rgba(15,138,95,.28); border-radius:12px; padding:12px 14px; margin:0 0 16px}
+  .ok b{color:var(--mint)}
+  .note{background:var(--warnbg); border:1px solid var(--warnline); border-radius:12px; padding:12px 14px; margin:0 0 16px; font-size:15.5px}
+  table{width:100%; border-collapse:collapse; margin:0 0 16px; font-size:15.5px}
+  th,td{border:1px solid var(--line); padding:10px 12px; text-align:left; vertical-align:top}
+  th{background:rgba(36,87,230,.07); font-weight:600; white-space:nowrap}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:14.5px;
+    background:rgba(36,87,230,.08); padding:1px 6px; border-radius:6px}
+  a{color:var(--brand2); text-underline-offset:3px}
+  .langbar{display:flex; gap:8px; margin:16px 0 0}
+  .langbar a{background:var(--card); border:1px solid var(--line); border-radius:999px;
+    padding:6px 14px; font-size:14px; text-decoration:none}
+  .en{border-top:2px dashed var(--line); margin-top:26px; padding-top:6px}
+  footer{margin-top:26px; text-align:center; color:var(--muted); font-size:14px; line-height:1.9}
+  footer .brand{color:var(--brand); font-weight:700}
+  @media (max-width:640px){
+    body{font-size:16px}
+    .wrap{padding:18px 14px 56px}
+    header.top{padding:22px 18px; border-radius:16px}
+    header.top h1{font-size:22px}
+    .summary{grid-template-columns:repeat(2,1fr)}
+    section{padding:18px 16px 4px}
+    th{white-space:normal}
+    table,thead,tbody,tr,th,td{display:block; width:100%}
+    thead{display:none}
+    tr{border:1px solid var(--line); border-radius:12px; margin-bottom:10px; overflow:hidden}
+    td{border:0; border-bottom:1px solid var(--line)}
+    td:last-child{border-bottom:0}
+    td::before{content:attr(data-l); display:block; font-size:13px; color:var(--muted); margin-bottom:2px}
+  }
+  @media print{
+    body{background:#fff; color:#000; font-size:12pt}
+    header.top{box-shadow:none; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+    section{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <p class="kicker">개인정보처리방침 · PRIVACY POLICY</p>
+    <h1>여행미츄 (TravelMeetYou)</h1>
+    <p class="sub">공유 한 번으로 장소를 모으고, 모은 곳으로 여행 일정을 짜는 장소 보관함</p>
+    <p class="meta">
+      <span>패키지 com.meetyou.travel</span>
+      <span>버전 1.9.1</span>
+      <span>시행일 2026-12-15</span>
+    </p>
+  </header>
+
+  <div class="summary">
+    <div><b>없음</b><small>수집하는 개인정보</small></div>
+    <div><b>없음</b><small>광고·분석 SDK</small></div>
+    <div><b>없음</b><small>회원가입·로그인</small></div>
+    <div><b>기기 안</b><small>장소·사진·코스 저장</small></div>
+  </div>
+
+  <div class="langbar"><a href="#en">English version ↓</a></div>
+
+  <section>
+    <h2><span class="n">1</span>적용 범위와 운영자</h2>
+    <p>이 개인정보처리방침은 개인 개발자 <strong>김성운</strong>이 배포하는 안드로이드 앱 <strong>여행미츄(TravelMeetYou)</strong>(패키지 <code>com.meetyou.travel</code>, 이하 “앱”)에 적용됩니다.</p>
+    <p>앱은 릴스·지도·스크린샷에서 본 장소를 <strong>공유 한 번으로 카드로 모으고</strong>, 모은 장소로 <strong>동선·시각이 붙은 여행 일정</strong>을 만들어 주는 도구입니다.</p>
+    <div class="ok"><b>한 줄 요약</b> — 앱은 이용자의 개인정보를 <strong>수집하지 않습니다</strong>. 저장한 장소·사진·메모·코스는 <strong>이용자의 기기 안에만</strong> 있으며, 지도·장소 검색을 할 때만 카카오·네이버·TMAP 같은 <strong>공개 API에 검색어를 보내고 결과를 받습니다</strong>. 개발자가 그 내용을 받아 보관하는 서버는 없습니다.</div>
+  </section>
+
+  <section>
+    <h2><span class="n">2</span>수집하지 않는 것</h2>
+    <ul>
+      <li>회원가입·로그인·소셜 계정 연동 — <strong>없음</strong></li>
+      <li>이름·전화번호·이메일·주소·생년월일 등 신상정보 입력란 — <strong>없음</strong></li>
+      <li>광고 SDK·분석(애널리틱스)·크래시 수집 SDK — <strong>없음</strong></li>
+      <li>개발자가 운영하는 서버로의 전송 — <strong>없음</strong> (앱에는 개발자 서버가 없습니다)</li>
+      <li>연락처·통화기록·문자·캘린더 접근 — <strong>없음</strong></li>
+      <li>기기 식별자(광고 ID·IMEI 등) 수집 — <strong>없음</strong></li>
+    </ul>
+    <p class="muted">앱을 내려받은 경로(Google Play)에서 구글이 처리하는 정보는 Google의 개인정보처리방침을 따릅니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">3</span>기기 안에만 저장되는 정보</h2>
+    <p>앱은 아래 값을 <strong>기기 안</strong>에만 저장합니다(앱 전용 SQLite 데이터베이스·파일·설정). 개발자나 제3자에게 보내지 않으며, 다른 앱이 읽을 수 없습니다.</p>
+    <table>
+      <thead><tr><th>저장 항목</th><th>쓰임</th></tr></thead>
+      <tbody>
+        <tr><td data-l="저장 항목">장소 카드 — 이름·주소·좌표·전화번호·분류·별점·키워드·출처 링크</td><td data-l="쓰임">보관함 목록·지도·코스에서 보여 주기 위해</td></tr>
+        <tr><td data-l="저장 항목">메모·태그·방문 표시·저장일</td><td data-l="쓰임">내가 적은 기록을 다시 찾고 거르기 위해</td></tr>
+        <tr><td data-l="저장 항목">장소 사진(썸네일 포함)</td><td data-l="쓰임">카드에 사진을 보여 주기 위해. 앱 전용 폴더에만 저장합니다.</td></tr>
+        <tr><td data-l="저장 항목">여행 코스 — 일차·정거장·시각·이동거리·제목</td><td data-l="쓰임">일정과 동선 지도, 요약 이미지를 만들기 위해</td></tr>
+        <tr><td data-l="저장 항목">핫플 발견 캐시 — 지역별로 모은 후보 목록</td><td data-l="쓰임">같은 동네를 다시 열 때 12시간 동안 그대로 보여 주기 위해</td></tr>
+        <tr><td data-l="저장 항목">설정 — 앱 언어(한국어/English), 필터·정렬, 지난 지역</td><td data-l="쓰임">앱을 다시 열어도 같은 화면 상태로 시작하기 위해</td></tr>
+        <tr><td data-l="저장 항목">API 키 — 카카오 REST 키 · TMAP AppKey(선택)</td><td data-l="쓰임">이용자가 직접 넣은 경우에만 저장하고, 그 키로만 검색합니다. 언제든 지울 수 있습니다.</td></tr>
+        <tr><td data-l="저장 항목">백업 파일(JSON) — 이용자가 [내보내기]를 누를 때만</td><td data-l="쓰임">폰을 바꿀 때 되살리기 위해 Downloads 폴더에 만듭니다. 만든 파일은 이용자의 것입니다.</td></tr>
+      </tbody>
+    </table>
+    <p>이 값들은 앱 안에서 직접 지우거나 바꿀 수 있고(장소 삭제 · 사진 정리 · 백업), 앱을 삭제하면 함께 지워집니다. 백업 파일은 이용자가 만든 파일이므로 앱을 지워도 남으며, 직접 지우면 됩니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">4</span>외부와 통신하는 경우 (검색·지도)</h2>
+    <p>앱은 장소를 찾고 사진·정보를 채울 때만 아래 서비스에 <strong>검색어나 장소 번호</strong>를 보내고, 답으로 받은 공개 정보를 화면에 보여 줍니다. 보낸 값은 그 서비스의 개인정보처리방침을 따릅니다.</p>
+    <table>
+      <thead><tr><th>서비스</th><th>무엇을 보내나</th><th>언제</th></tr></thead>
+      <tbody>
+        <tr><td data-l="서비스">카카오 로컬 API <code>dapi.kakao.com</code></td><td data-l="보내는 값">이용자가 넣은 카카오 REST 키 + 검색어(지역·상호명)</td><td data-l="언제">[＋ 추가]·핫플 발견에서 장소를 검색할 때</td></tr>
+        <tr><td data-l="서비스">카카오맵 웹 <code>map.kakao.com</code> · <code>place.map.kakao.com</code></td><td data-l="보내는 값">즐겨찾기 그룹 주소, 장소 번호</td><td data-l="언제">즐겨찾기 가져오기, 사진·분류·전화번호 채우기</td></tr>
+        <tr><td data-l="서비스">네이버 지도 <code>m.map.naver.com</code> · <code>m.place.naver.com</code></td><td data-l="보내는 값">검색어, 장소 번호</td><td data-l="언제">네이버 지도 검색·장소 상세·사진 가져오기</td></tr>
+        <tr><td data-l="서비스">TMAP Open API <code>apis.openapi.sk.com</code></td><td data-l="보내는 값">이용자가 넣은 AppKey + 검색어</td><td data-l="언제">키를 넣었을 때만 · 장소 검색</td></tr>
+        <tr><td data-l="서비스">유튜브 <code>youtube.com</code> · 검색(DuckDuckGo·Bing)</td><td data-l="보내는 값">검색어(지역·테마)</td><td data-l="언제">핫플 발견에서 후보를 모을 때</td></tr>
+        <tr><td data-l="서비스">인스타그램 oEmbed <code>instagram.com/api/v1/oembed</code></td><td data-l="보내는 값">공유받은 게시물 주소</td><td data-l="언제">릴스를 공유했을 때 캡션·작성자를 읽기 위해</td></tr>
+        <tr><td data-l="서비스">OpenStreetMap 타일 <code>tile.openstreetmap.org</code></td><td data-l="보내는 값">지도에 보이는 구역의 좌표</td><td data-l="언제">앱 안 지도 화면·동선 지도를 그릴 때</td></tr>
+        <tr><td data-l="서비스">안드로이드 Geocoder(기기)</td><td data-l="보내는 값">현재 좌표</td><td data-l="언제">[내 주변]의 동네 이름을 얻을 때(기기 OS가 처리)</td></tr>
+      </tbody>
+    </table>
+    <div class="note">앱은 검색 결과를 <strong>이용자의 기기에만</strong> 저장합니다. 개발자는 검색어·장소·사진을 받아 보는 서버를 운영하지 않으며, 어떤 값도 판매·공유하지 않습니다.</div>
+  </section>
+
+  <section>
+    <h2><span class="n">5</span>권한</h2>
+    <table>
+      <thead><tr><th>권한</th><th>쓰임</th></tr></thead>
+      <tbody>
+        <tr><td data-l="권한">인터넷</td><td data-l="쓰임">장소 검색·지도·사진·핫플 수집 (위 4항의 서비스)</td></tr>
+        <tr><td data-l="권한">위치(대략·정확)</td><td data-l="쓰임"><strong>선택</strong> — 카드의 거리 표시와 [내 주변] 정렬에만 씁니다. 위치는 저장하지 않고, 지도 검색어로도 쓰지 않습니다. 허용하지 않아도 앱의 다른 기능은 그대로 동작합니다.</td></tr>
+        <tr><td data-l="권한">저장공간(Android 9 이하만)</td><td data-l="쓰임">백업 파일을 Downloads 폴더에 만들 때만</td></tr>
+      </tbody>
+    </table>
+    <p>앱은 사진첩 전체를 읽지 않습니다. 사진은 ① 카카오·네이버의 공개 사진 주소에서 받아 오거나 ② 이용자가 [사진 추가]로 직접 고른 한 장만 앱 전용 폴더에 복사합니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">6</span>공유로 들어온 내용</h2>
+    <p>다른 앱에서 [공유]로 보낸 글·링크·사진은 <strong>그 순간 화면에 보여 주고 장소 후보를 찾는 데만</strong> 쓰입니다. 이용자가 [저장]을 누른 장소만 기기에 남고, 그렇지 않은 내용은 저장되지 않습니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">7</span>보관 기간과 삭제</h2>
+    <ul>
+      <li>기기 안 데이터 — 이용자가 지우거나 앱을 삭제할 때까지. 앱 안에서 장소·사진·코스를 각각 지울 수 있습니다.</li>
+      <li>백업 파일 — 이용자가 만든 파일이며, 지우는 것도 이용자입니다.</li>
+      <li>API 키 — [⋮] → API 키에서 비우면 즉시 지워집니다.</li>
+      <li>개발자는 위 값 중 어느 것도 가지고 있지 않으므로, 삭제 요청을 받아 처리할 서버 데이터가 없습니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">8</span>아동·변경·문의</h2>
+    <p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+    <p>이 방침이 바뀌면 이 페이지에 새 시행일과 함께 올립니다. 중요한 변경은 앱 버전 안내에도 적습니다.</p>
+    <p>문의: <a href="mailto:ks5290@gmail.com">ks5290@gmail.com</a> (개발자 김성운)</p>
+  </section>
+
+  <!-- ===================== English ===================== -->
+  <div class="en" id="en">
+    <header class="top">
+      <p class="kicker">PRIVACY POLICY · 개인정보처리방침</p>
+      <h1>TravelMeetYou</h1>
+      <p class="sub">Collect places with one share — then turn them into a trip plan</p>
+      <p class="meta">
+        <span>package com.meetyou.travel</span>
+        <span>version 1.9.1</span>
+        <span>effective 2026-12-15</span>
+      </p>
+    </header>
+
+    <div class="summary">
+      <div><b>None</b><small>personal data collected</small></div>
+      <div><b>None</b><small>ads or analytics SDKs</small></div>
+      <div><b>None</b><small>accounts or sign-in</small></div>
+      <div><b>On device</b><small>places, photos, plans</small></div>
+    </div>
+
+    <section>
+      <h2><span class="n">1</span>Scope and operator</h2>
+      <p>This policy covers the Android app <strong>TravelMeetYou</strong> (package <code>com.meetyou.travel</code>), published by the individual developer <strong>Seongun Kim</strong>.</p>
+      <div class="ok"><b>In one line</b> — the app <strong>does not collect your personal information</strong>. The places, photos, memos and trip plans you save stay <strong>on your phone</strong>. When you search for places, the app sends only <strong>your search words</strong> to public map and search services (Kakao, Naver, TMAP, YouTube, DuckDuckGo/Bing, OpenStreetMap) and shows what they return. The developer has no server that receives this content.</div>
+    </section>
+
+    <section>
+      <h2><span class="n">2</span>What the app does not do</h2>
+      <ul>
+        <li>No accounts, sign-in or social login.</li>
+        <li>No name, phone, email, address or birthday fields.</li>
+        <li>No ad, analytics or crash-reporting SDKs.</li>
+        <li>No developer-run server: nothing is uploaded to us.</li>
+        <li>No access to contacts, call logs, SMS or calendar.</li>
+        <li>No device identifiers (advertising ID, IMEI) collected.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="n">3</span>Stored only on your device</h2>
+      <p>The app keeps the following in its own private storage (SQLite database, files, preferences). It is not sent to the developer or to third parties, and other apps cannot read it.</p>
+      <table>
+        <thead><tr><th>Item</th><th>Purpose</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Item">Place cards — name, address, coordinates, phone, category, rating, keywords, source link</td><td data-l="Purpose">To show them in your library, map and trip plans</td></tr>
+          <tr><td data-l="Item">Memos, tags, visited marks, saved date</td><td data-l="Purpose">To find and filter your own notes</td></tr>
+          <tr><td data-l="Item">Place photos (including thumbnails)</td><td data-l="Purpose">To show a photo on each card; kept in the app-private folder</td></tr>
+          <tr><td data-l="Item">Trip plans — days, stops, times, distances, titles</td><td data-l="Purpose">To draw the route map and summary image</td></tr>
+          <tr><td data-l="Item">Discover cache — candidates collected per area</td><td data-l="Purpose">To show the same list for 12 hours when you reopen an area</td></tr>
+          <tr><td data-l="Item">Settings — app language (한국어/English), filters, last area</td><td data-l="Purpose">To start where you left off</td></tr>
+          <tr><td data-l="Item">API keys — Kakao REST key, TMAP AppKey (optional)</td><td data-l="Purpose">Only if you enter them yourself; used only for your searches and deletable at any time</td></tr>
+          <tr><td data-l="Item">Backup file (JSON) — only when you tap Export</td><td data-l="Purpose">To restore everything on a new phone; written to Downloads and owned by you</td></tr>
+        </tbody>
+      </table>
+      <p>You can delete any of this inside the app (delete a place, clean up photos, restore a backup), and uninstalling the app removes it. A backup file you exported stays until you delete it.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">4</span>Network requests (search and maps)</h2>
+      <p>To find places and fill in photos and details, the app sends <strong>search words or place IDs</strong> to the services below and displays the public information they return. What those services do with the request follows their own policies.</p>
+      <table>
+        <thead><tr><th>Service</th><th>What is sent</th><th>When</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Service">Kakao Local API <code>dapi.kakao.com</code></td><td data-l="What">Your Kakao REST key and search words</td><td data-l="When">Place search in Add and Discover</td></tr>
+          <tr><td data-l="Service">Kakao Map web <code>map.kakao.com</code> · <code>place.map.kakao.com</code></td><td data-l="What">Favorites group link, place ID</td><td data-l="When">Importing favorites; filling photos, category and phone</td></tr>
+          <tr><td data-l="Service">Naver Map <code>m.map.naver.com</code> · <code>m.place.naver.com</code></td><td data-l="What">Search words, place ID</td><td data-l="When">Naver place search, details and photos</td></tr>
+          <tr><td data-l="Service">TMAP Open API <code>apis.openapi.sk.com</code></td><td data-l="What">Your AppKey and search words</td><td data-l="When">Only when you add a TMAP key</td></tr>
+          <tr><td data-l="Service">YouTube <code>youtube.com</code> · search (DuckDuckGo, Bing)</td><td data-l="What">Area and theme search words</td><td data-l="When">Collecting Discover candidates</td></tr>
+          <tr><td data-l="Service">Instagram oEmbed</td><td data-l="What">The post link you shared</td><td data-l="When">Reading a shared reel's caption</td></tr>
+          <tr><td data-l="Service">OpenStreetMap tiles</td><td data-l="What">Coordinates of the map view</td><td data-l="When">Drawing the in-app and route maps</td></tr>
+          <tr><td data-l="Service">Android Geocoder (device)</td><td data-l="What">Your current coordinates</td><td data-l="When">Naming the area for “Near me” (handled by the OS)</td></tr>
+        </tbody>
+      </table>
+      <div class="note">Search results are stored <strong>only on your device</strong>. The developer keeps no server that receives your searches, places or photos, and nothing is sold or shared.</div>
+    </section>
+
+    <section>
+      <h2><span class="n">5</span>Permissions</h2>
+      <table>
+        <thead><tr><th>Permission</th><th>Purpose</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Permission">Internet</td><td data-l="Purpose">Place search, maps, photos and Discover (section 4)</td></tr>
+          <tr><td data-l="Permission">Location (approximate, precise)</td><td data-l="Purpose"><strong>Optional</strong> — used only to show distances on cards and to sort by “Near me”. It is never stored and never used as a search word. The rest of the app works without it.</td></tr>
+          <tr><td data-l="Permission">Storage (Android 9 and lower only)</td><td data-l="Purpose">Writing a backup file to Downloads</td></tr>
+        </tbody>
+      </table>
+      <p>The app never scans your whole photo library. A photo is either fetched from a public Kakao/Naver photo URL, or copied from the single photo you pick with [Add a photo].</p>
+    </section>
+
+    <section>
+      <h2><span class="n">6</span>Content you share into the app</h2>
+      <p>Text, links and images shared from other apps are shown at that moment and used only to look up place candidates. Only places you tap [Save] stay on the device; anything else is not stored.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">7</span>Retention and deletion</h2>
+      <ul>
+        <li>Data on the device — kept until you delete it or uninstall the app. Places, photos and plans can each be deleted in the app.</li>
+        <li>Backup files — created by you and deleted by you.</li>
+        <li>API keys — cleared immediately when you empty the field under [⋮] → API keys.</li>
+        <li>We hold none of the above, so there is no server data for us to delete on request.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="n">8</span>Children, changes, contact</h2>
+      <p>The app is not directed to children under 14 and does not knowingly collect their personal information.</p>
+      <p>If this policy changes, the new effective date is published on this page, and significant changes are noted in the app's release notes.</p>
+      <p>Contact: <a href="mailto:ks5290@gmail.com">ks5290@gmail.com</a> (developer Seongun Kim)</p>
+    </section>
+  </div>
+
+  <footer>
+    <p><span class="brand">여행미츄 TravelMeetYou</span> · com.meetyou.travel · v1.9.1</p>
+    <p>이 방침은 앱과 함께 배포됩니다. · This policy ships with the app.</p>
+  </footer>
+</div>
+</body>
+</html>
